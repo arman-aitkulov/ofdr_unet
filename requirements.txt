@@ -1,0 +1,8 @@
+numpy
+scipy
+matplotlib
+torch
+scikit-learn
+natsort
+# optional, for GPU acceleration of the simulation (match your CUDA version):
+# cupy-cuda12x

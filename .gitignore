@@ -1,0 +1,5 @@
+__pycache__/
+simulated_data/
+models/*
+!models/.gitkeep
+.DS_Store
